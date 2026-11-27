@@ -54,6 +54,14 @@ engineering problems.
 - Scientific data analysis and automation
 
 ---
+
+## Education
+
+**Indian Institute of Technology Hyderabad**
+
+B.Tech. in Materials Science and Metallurgical Engineering
+
+---
 <!--
 **Devanjan10/Devanjan10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
