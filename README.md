@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi I am Devanjan Biswas
+### Engineering Student | Robotics & AI | Materials Science
 
 <!--
 **Devanjan10/Devanjan10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
