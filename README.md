@@ -67,7 +67,7 @@ B.Tech. in Materials Science and Metallurgical Engineering
 I am open to research collaborations, open-source contributions,
 technical discussions and interdisciplinary engineering projects.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/devanjan-biswas-038864313)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devanjan-biswas-038864313/)
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:biswasdevanjan@gmail.com)
 
